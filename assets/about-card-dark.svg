@@ -1,0 +1,159 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 364" width="860" height="364" role="img" aria-label="About Sree Rishi: Building reliable, autonomous AI systems with Python, LLMs, Generative AI and Agentic AI. Currently Building Bharat Health Agent with 5 agents: Orchestrator, Extraction, Reconciliation, Summary, Verifier. Education: B.Tech IT, Sona College of Technology (2023-2027).">
+  <defs>
+    <linearGradient id="abf-bg-dark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0D1117"/>
+      <stop offset="55%" stop-color="#111622"/>
+      <stop offset="100%" stop-color="#0D1117"/>
+    </linearGradient>
+    <linearGradient id="abf-accent-dark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8B5CF6"/>
+      <stop offset="100%" stop-color="#3B82F6"/>
+    </linearGradient>
+    <radialGradient id="abf-aura-v-dark" cx="14%" cy="18%" r="48%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0"/>
+      <animate attributeName="cx" values="10%;42%;10%" dur="12s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="14%;45%;14%" dur="10s" repeatCount="indefinite"/>
+    </radialGradient>
+    <radialGradient id="abf-aura-b-dark" cx="86%" cy="80%" r="48%">
+      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#3B82F6" stop-opacity="0"/>
+      <animate attributeName="cx" values="90%;56%;90%" dur="14s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="84%;48%;84%" dur="11s" repeatCount="indefinite"/>
+    </radialGradient>
+    <pattern id="abf-dots-dark" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.05" fill="#8B949E" fill-opacity="0.14"/>
+      <animateTransform attributeName="patternTransform" type="translate" from="0 0" to="26 26" dur="16s" repeatCount="indefinite"/>
+    </pattern>
+    <clipPath id="abf-clip-dark">
+      <rect x="0.5" y="0.5" width="859" height="363" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#abf-clip-dark)">
+    <rect width="860" height="364" fill="url(#abf-bg-dark)"/>
+    <rect width="860" height="364" fill="url(#abf-aura-v-dark)"/>
+    <rect width="860" height="364" fill="url(#abf-aura-b-dark)"/>
+    <rect width="860" height="364" fill="url(#abf-dots-dark)"/>
+
+    <!-- Subtle diagonal sheen -->
+    <rect x="-260" y="0" width="220" height="364" fill="#8B5CF6" opacity="0.03" transform="skewX(-18)">
+      <animate attributeName="x" values="-280;1080" dur="10s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- Top accent gradient bar + gliding highlight -->
+    <rect x="0" y="0" width="860" height="2.8" fill="url(#abf-accent-dark)" opacity="0.55"/>
+    <rect x="0" y="0" width="170" height="2.8" rx="1.4" fill="url(#abf-accent-dark)">
+      <animate attributeName="x" values="-170;860" dur="6.5s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- Section 1: Bio Intro -->
+    <g opacity="0">
+      <animate attributeName="opacity" from="0" to="1" dur="0.55s" begin="0s" fill="freeze"/>
+      <animateTransform attributeName="transform" type="translate" from="0 6" to="0 0" dur="0.55s" begin="0s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1"/>
+      <text x="430" y="42" text-anchor="middle" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Inter',Helvetica,Arial,sans-serif" font-size="14.5" font-weight="400" fill="#F0F6FC">Building reliable, autonomous AI systems with <tspan font-weight="700" fill="#A78BFA">Python, LLMs, Generative AI &amp; Agentic AI</tspan> —</text>
+      <text x="430" y="65" text-anchor="middle" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Inter',Helvetica,Arial,sans-serif" font-size="13.5" font-weight="400" fill="#9CA3AF">focused on turning complex real-world problems into practical, human-in-the-loop solutions.</text>
+    </g>
+
+    <line x1="48" y1="88" x2="812" y2="88" stroke="#21262D" stroke-width="1"/>
+
+    <!-- Section 2: Currently Building + 5-Agent Pipeline -->
+    <g opacity="0">
+      <animate attributeName="opacity" from="0" to="1" dur="0.55s" begin="0.12s" fill="freeze"/>
+      <text x="430" y="114" text-anchor="middle" font-family="'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10.2" font-weight="700" letter-spacing="1.2" fill="#8B5CF6">CURRENTLY BUILDING</text>
+      <text x="430" y="139" text-anchor="middle" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Inter',Helvetica,Arial,sans-serif" font-size="16" font-weight="700" fill="#F0F6FC">Bharat Health Agent</text>
+      <text x="430" y="159" text-anchor="middle" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Inter',Helvetica,Arial,sans-serif" font-size="12.2" fill="#9CA3AF">ABDM-integrated multi-agent system building conflict-aware timelines so doctors make the final call.</text>
+    </g>
+
+    <!-- Animated 5-Agent Pipeline -->
+    <g>
+      <line x1="110" y1="186" x2="750" y2="186" stroke="#30363D" stroke-width="2" stroke-linecap="round"/>
+      <line x1="110" y1="186" x2="750" y2="186" stroke="url(#abf-accent-dark)" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="130 680" opacity="0.9">
+        <animate attributeName="stroke-dashoffset" from="130" to="-680" dur="4.25s" repeatCount="indefinite"/>
+      </line>
+      <circle r="4" fill="#3B82F6">
+        <animateMotion dur="4.25s" repeatCount="indefinite" path="M110,186 L750,186"/>
+        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.05;0.95;1" dur="4.25s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="110" cy="186" r="13" fill="none" stroke="#8B5CF6" stroke-width="2">
+        <animate attributeName="r" values="13;22;13" dur="4.25s" begin="0.00s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.75;0;0;0.75" keyTimes="0;0.22;0.9;1" dur="4.25s" begin="0.00s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="110" cy="186" r="13" fill="#0D1117" stroke="#8B5CF6" stroke-width="2.4"/>
+      <circle cx="110" cy="186" r="4.2" fill="#A78BFA">
+        <animate attributeName="r" values="4.2;6.4;4.2;4.2" keyTimes="0;0.12;0.28;1" dur="4.25s" begin="0.00s" repeatCount="indefinite"/>
+      </circle>
+      <text x="110" y="220" text-anchor="middle" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Inter',Helvetica,Arial,sans-serif" font-size="12.5" font-weight="600" fill="#F0F6FC">Orchestrator</text>
+      <circle cx="270" cy="186" r="13" fill="none" stroke="#3B82F6" stroke-width="2">
+        <animate attributeName="r" values="13;22;13" dur="4.25s" begin="0.85s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.75;0;0;0.75" keyTimes="0;0.22;0.9;1" dur="4.25s" begin="0.85s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="270" cy="186" r="13" fill="#0D1117" stroke="#8B5CF6" stroke-width="2.4"/>
+      <circle cx="270" cy="186" r="4.2" fill="#A78BFA">
+        <animate attributeName="r" values="4.2;6.4;4.2;4.2" keyTimes="0;0.12;0.28;1" dur="4.25s" begin="0.85s" repeatCount="indefinite"/>
+      </circle>
+      <text x="270" y="220" text-anchor="middle" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Inter',Helvetica,Arial,sans-serif" font-size="12.5" font-weight="600" fill="#F0F6FC">Extraction</text>
+      <circle cx="430" cy="186" r="13" fill="none" stroke="#8B5CF6" stroke-width="2">
+        <animate attributeName="r" values="13;22;13" dur="4.25s" begin="1.70s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.75;0;0;0.75" keyTimes="0;0.22;0.9;1" dur="4.25s" begin="1.70s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="430" cy="186" r="13" fill="#0D1117" stroke="#8B5CF6" stroke-width="2.4"/>
+      <circle cx="430" cy="186" r="4.2" fill="#A78BFA">
+        <animate attributeName="r" values="4.2;6.4;4.2;4.2" keyTimes="0;0.12;0.28;1" dur="4.25s" begin="1.70s" repeatCount="indefinite"/>
+      </circle>
+      <text x="430" y="220" text-anchor="middle" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Inter',Helvetica,Arial,sans-serif" font-size="12.5" font-weight="600" fill="#F0F6FC">Reconciliation</text>
+      <circle cx="590" cy="186" r="13" fill="none" stroke="#3B82F6" stroke-width="2">
+        <animate attributeName="r" values="13;22;13" dur="4.25s" begin="2.55s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.75;0;0;0.75" keyTimes="0;0.22;0.9;1" dur="4.25s" begin="2.55s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="590" cy="186" r="13" fill="#0D1117" stroke="#8B5CF6" stroke-width="2.4"/>
+      <circle cx="590" cy="186" r="4.2" fill="#A78BFA">
+        <animate attributeName="r" values="4.2;6.4;4.2;4.2" keyTimes="0;0.12;0.28;1" dur="4.25s" begin="2.55s" repeatCount="indefinite"/>
+      </circle>
+      <text x="590" y="220" text-anchor="middle" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Inter',Helvetica,Arial,sans-serif" font-size="12.5" font-weight="600" fill="#F0F6FC">Summary</text>
+      <circle cx="750" cy="186" r="13" fill="none" stroke="#8B5CF6" stroke-width="2">
+        <animate attributeName="r" values="13;22;13" dur="4.25s" begin="3.40s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.75;0;0;0.75" keyTimes="0;0.22;0.9;1" dur="4.25s" begin="3.40s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="750" cy="186" r="13" fill="#0D1117" stroke="#8B5CF6" stroke-width="2.4"/>
+      <circle cx="750" cy="186" r="4.2" fill="#A78BFA">
+        <animate attributeName="r" values="4.2;6.4;4.2;4.2" keyTimes="0;0.12;0.28;1" dur="4.25s" begin="3.40s" repeatCount="indefinite"/>
+      </circle>
+      <text x="750" y="220" text-anchor="middle" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Inter',Helvetica,Arial,sans-serif" font-size="12.5" font-weight="600" fill="#F0F6FC">Verifier</text>
+    </g>
+
+    <line x1="48" y1="242" x2="812" y2="242" stroke="#21262D" stroke-width="1"/>
+
+    <!-- Section 3: 3-Column Summary Grid -->
+    <line x1="286" y1="262" x2="286" y2="338" stroke="#21262D" stroke-width="1"/>
+    <line x1="574" y1="262" x2="574" y2="338" stroke="#21262D" stroke-width="1"/>
+
+    <g opacity="0">
+      <animate attributeName="opacity" from="0" to="1" dur="0.55s" begin="0.2s" fill="freeze"/>
+      <animateTransform attributeName="transform" type="translate" from="0 6" to="0 0" dur="0.55s" begin="0.2s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1"/>
+      <text x="143" y="274" text-anchor="middle" font-family="'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10.2" font-weight="700" letter-spacing="1" fill="#8B5CF6">EDUCATION</text>
+      <text x="143" y="299" text-anchor="middle" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Inter',Helvetica,Arial,sans-serif" font-size="13.5" font-weight="700" fill="#F0F6FC">B.Tech Information Tech</text>
+      <text x="143" y="319" text-anchor="middle" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Inter',Helvetica,Arial,sans-serif" font-size="11.8" fill="#9CA3AF">Sona College of Technology</text>
+      <text x="143" y="336" text-anchor="middle" font-family="'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10.5" fill="#9CA3AF">Salem · 2023–2027</text>
+    </g>
+
+    <g opacity="0">
+      <animate attributeName="opacity" from="0" to="1" dur="0.55s" begin="0.3s" fill="freeze"/>
+      <animateTransform attributeName="transform" type="translate" from="0 6" to="0 0" dur="0.55s" begin="0.3s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1"/>
+      <text x="430" y="274" text-anchor="middle" font-family="'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10.2" font-weight="700" letter-spacing="1" fill="#3B82F6">CORE FOCUS</text>
+      <text x="430" y="299" text-anchor="middle" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Inter',Helvetica,Arial,sans-serif" font-size="13" font-weight="600" fill="#F0F6FC">Autonomous Agents · LLMs</text>
+      <text x="430" y="319" text-anchor="middle" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Inter',Helvetica,Arial,sans-serif" font-size="11.8" fill="#9CA3AF">Generative AI · Computer Vision</text>
+      <text x="430" y="336" text-anchor="middle" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Inter',Helvetica,Arial,sans-serif" font-size="11.3" fill="#9CA3AF">Human-in-the-Loop Safety</text>
+    </g>
+
+    <g opacity="0">
+      <animate attributeName="opacity" from="0" to="1" dur="0.55s" begin="0.4s" fill="freeze"/>
+      <animateTransform attributeName="transform" type="translate" from="0 6" to="0 0" dur="0.55s" begin="0.4s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1"/>
+      <text x="717" y="274" text-anchor="middle" font-family="'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10.2" font-weight="700" letter-spacing="1" fill="#8B5CF6">TARGET ROLES</text>
+      <text x="717" y="299" text-anchor="middle" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Inter',Helvetica,Arial,sans-serif" font-size="13" font-weight="600" fill="#F0F6FC">AI Engineer · Generative AI</text>
+      <text x="717" y="319" text-anchor="middle" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Inter',Helvetica,Arial,sans-serif" font-size="11.8" fill="#9CA3AF">Applied AI · Agentic AI</text>
+      <text x="717" y="336" text-anchor="middle" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Inter',Helvetica,Arial,sans-serif" font-size="11.3" fill="#9CA3AF">AI Software Engineer · Python Dev</text>
+    </g>
+  </g>
+  <rect x="0.5" y="0.5" width="859" height="363" rx="16" fill="none" stroke="#30363D" stroke-width="1.2"/>
+</svg>

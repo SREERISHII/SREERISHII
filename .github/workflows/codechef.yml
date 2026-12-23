@@ -1,0 +1,52 @@
+name: Update CodeChef Live Tracker
+
+on:
+  # Refresh daily at 02:00 UTC
+  schedule:
+    - cron: "0 2 * * *"
+
+  # Manual trigger from the Actions tab
+  workflow_dispatch:
+
+  # Update immediately when script or workflow changes
+  push:
+    branches:
+      - main
+    paths:
+      - "scripts/update_codechef.py"
+      - ".github/workflows/codechef.yml"
+
+jobs:
+  update:
+    name: Refresh CodeChef SVGs
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Generate dark and light CodeChef SVGs
+        env:
+          CODECHEF_HANDLE: sreerishi_110
+        run: python scripts/update_codechef.py
+
+      - name: Commit updated SVGs if changed
+        run: |
+          if git diff --quiet assets/codechef-dark.svg assets/codechef-light.svg; then
+            echo "No CodeChef stat changes."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/codechef-dark.svg assets/codechef-light.svg
+          git commit -m "chore: update CodeChef live tracker SVGs"
+          git push
+

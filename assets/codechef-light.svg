@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 226" width="760" height="226" role="img" aria-labelledby="cc-title-light cc-desc-light">
+  <title id="cc-title-light">CodeChef Live Tracker — sreerishi_110</title>
+  <desc id="cc-desc-light">643 problems solved, current rating 851  ·  1★, highest rating 851, current streak 1 day, highest streak 15 days, 50 active days.</desc>
+  <defs>
+    <linearGradient id="cc-bg-light" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F8FAFC"/>
+    </linearGradient>
+    <linearGradient id="cc-accent-light" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7C3AED"/>
+      <stop offset="100%" stop-color="#2563EB"/>
+    </linearGradient>
+    <linearGradient id="cc-bar-light" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#2563EB"/>
+      <stop offset="100%" stop-color="#7C3AED"/>
+    </linearGradient>
+    <clipPath id="cc-clip-light">
+      <rect x="0.5" y="0.5" width="759" height="225" rx="15"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#cc-clip-light)">
+    <rect width="760" height="226" fill="url(#cc-bg-light)"/>
+    <rect x="0" y="0" width="760" height="3" fill="url(#cc-accent-light)"/>
+
+    <!-- Header Row -->
+    <g transform="translate(26, 18)">
+      <g transform="translate(0, 1) scale(0.75)">
+        <path fill="#7C3AED" d="M11.257.004c-.37.011-.733.047-1.08.111-1.093.204-2.069.713-2.668 1.547-.615.855-.811 2.02-.542 3.311.201.964.677 1.883 1.298 2.662l.148.183-.137.147c-.618.665-1.031 1.462-1.158 2.34-.08.555-.044 1.132.111 1.674.096.337.234.661.41.962l.099.167-.15.107c-.685.487-1.269 1.134-1.693 1.89-.439.784-.683 1.682-.694 2.583-.01.797.148 1.592.464 2.323.516 1.196 1.42 2.203 2.567 2.84 1.147.638 2.473.937 3.794.85 1.321-.087 2.593-.556 3.633-1.337 1.04-.781 1.812-1.844 2.203-3.042.266-.814.377-1.676.322-2.53-.054-.854-.274-1.689-.645-2.456-.37-.767-.883-1.454-1.505-2.018l-.141-.128.092-.166c.296-.534.487-1.124.558-1.732.07-.608.02-1.225-.148-1.814-.168-.588-.451-1.139-.832-1.617-.206-.258-.439-.493-.694-.7l-.14-.114.119-.143c.546-.657.934-1.434 1.127-2.267.193-.833.184-1.703-.026-2.532-.21-.829-.616-1.597-1.179-2.235-.563-.638-1.266-1.129-2.044-1.43C12.712.128 11.992-.019 11.257.004z"/>
+      </g>
+      <text x="26" y="15" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Inter',Helvetica,Arial,sans-serif" font-size="14" font-weight="700" fill="#0F172A">CodeChef</text>
+      <text x="98" y="15" font-family="'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#475569">@sreerishi_110</text>
+    </g>
+
+    <!-- Pulsing LIVE Badge -->
+    <g transform="translate(658, 19)">
+      <rect width="76" height="22" rx="11" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+      <circle cx="15" cy="11" r="3.6" fill="#10B981">
+        <animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="15" cy="11" r="3.6" fill="none" stroke="#10B981" stroke-width="1">
+        <animate attributeName="r" values="3.6;8;3.6" dur="2s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.7;0;0.7" dur="2s" repeatCount="indefinite"/>
+      </circle>
+      <text x="27" y="14.8" font-family="'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10.5" font-weight="700" letter-spacing="0.8" fill="#475569">LIVE</text>
+    </g>
+
+    <line x1="26" y1="50" x2="734" y2="50" stroke="#E2E8F0" stroke-width="1"/>
+
+    <!-- Left: Animated Problems Solved Ring -->
+    <g transform="translate(96, 128)">
+      <circle cx="0" cy="0" r="46" fill="none" stroke="#E2E8F0" stroke-width="8"/>
+      <circle cx="0" cy="0" r="46" fill="none" stroke="url(#cc-accent-light)" stroke-width="8" stroke-linecap="round"
+              stroke-dasharray="289.03" stroke-dashoffset="289.03" transform="rotate(-90)">
+        <animate attributeName="stroke-dashoffset" from="289.03" to="103.18" dur="1.3s" fill="freeze"
+                 calcMode="spline" keySplines="0.22 1 0.36 1"/>
+      </circle>
+      <text x="0" y="6" text-anchor="middle" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Inter',Helvetica,Arial,sans-serif" font-size="25" font-weight="800" fill="#0F172A">643</text>
+      <text x="0" y="23" text-anchor="middle" font-family="'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="8.8" font-weight="600" letter-spacing="0.9" fill="#475569">SOLVED</text>
+    </g>
+
+    <text x="96" y="196" text-anchor="middle" font-family="'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9.2" fill="#64748B">GOAL 1,000</text>
+
+    <!-- Middle: Clean 3x2 Stat Grid -->
+    <line x1="184" y1="64" x2="184" y2="196" stroke="#E2E8F0" stroke-width="1"/>
+
+    <g transform="translate(206, 68)">
+      <text x="0" y="10" font-family="'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9.2" font-weight="600" letter-spacing="0.8" fill="#475569">RATING</text>
+      <text x="0" y="31" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Inter',Helvetica,Arial,sans-serif" font-size="20" font-weight="700" fill="#0F172A">851<tspan font-size="12.5" font-weight="600" fill="#7C3AED">  ·  1★</tspan></text>
+
+      <text x="148" y="10" font-family="'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9.2" font-weight="600" letter-spacing="0.8" fill="#475569">HIGHEST RATING</text>
+      <text x="148" y="31" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Inter',Helvetica,Arial,sans-serif" font-size="20" font-weight="700" fill="#0F172A">851</text>
+
+      <text x="0" y="56" font-family="'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9.2" font-weight="600" letter-spacing="0.8" fill="#475569">CURRENT STREAK</text>
+      <text x="0" y="77" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Inter',Helvetica,Arial,sans-serif" font-size="18.5" font-weight="700" fill="#2563EB">1 day</text>
+
+      <text x="148" y="56" font-family="'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9.2" font-weight="600" letter-spacing="0.8" fill="#475569">HIGHEST STREAK</text>
+      <text x="148" y="77" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Inter',Helvetica,Arial,sans-serif" font-size="18.5" font-weight="700" fill="#7C3AED">15 days</text>
+
+      <text x="0" y="102" font-family="'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9.2" font-weight="600" letter-spacing="0.8" fill="#475569">ACTIVE DAYS</text>
+      <text x="0" y="123" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Inter',Helvetica,Arial,sans-serif" font-size="18" font-weight="700" fill="#0F172A">50</text>
+
+      <text x="148" y="102" font-family="'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9.2" font-weight="600" letter-spacing="0.8" fill="#475569">BADGE</text>
+      <text x="148" y="121" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Inter',Helvetica,Arial,sans-serif" font-size="12" font-weight="600" fill="#0F172A">Problem Solver - Gold</text>
+    </g>
+
+    <!-- Right: Animated Recent Activity Bars -->
+    <line x1="490" y1="64" x2="490" y2="196" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="514" y="78" font-family="'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9.2" font-weight="600" letter-spacing="0.7" fill="#475569">LAST 12 ACTIVE DAYS</text>
+    <line x1="514" y1="158" x2="726" y2="158" stroke="#CBD5E1" stroke-width="1"/>
+      <rect x="514" y="158" width="12" height="0" rx="3" fill="url(#cc-bar-light)" opacity="0.95"><animate attributeName="height" from="0" to="66.0" dur="0.7s" begin="0.0s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1"/><animate attributeName="y" from="158" to="92.0" dur="0.7s" begin="0.0s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1"/><title>130 submissions</title></rect>
+      <rect x="532" y="158" width="12" height="0" rx="3" fill="#7C3AED" opacity="0.95"><animate attributeName="height" from="0" to="4.6" dur="0.7s" begin="0.08s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1"/><animate attributeName="y" from="158" to="153.4" dur="0.7s" begin="0.08s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1"/><title>9 submissions</title></rect>
+      <rect x="550" y="158" width="12" height="0" rx="3" fill="#2563EB" opacity="0.95"><animate attributeName="height" from="0" to="5.1" dur="0.7s" begin="0.16s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1"/><animate attributeName="y" from="158" to="152.9" dur="0.7s" begin="0.16s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1"/><title>10 submissions</title></rect>
+      <rect x="568" y="158" width="12" height="0" rx="3" fill="#7C3AED" opacity="0.95"><animate attributeName="height" from="0" to="4" dur="0.7s" begin="0.24s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1"/><animate attributeName="y" from="158" to="154" dur="0.7s" begin="0.24s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1"/><title>5 submissions</title></rect>
+      <rect x="586" y="158" width="12" height="0" rx="3" fill="url(#cc-bar-light)" opacity="0.95"><animate attributeName="height" from="0" to="42.1" dur="0.7s" begin="0.32s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1"/><animate attributeName="y" from="158" to="115.9" dur="0.7s" begin="0.32s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1"/><title>83 submissions</title></rect>
+      <rect x="604" y="158" width="12" height="0" rx="3" fill="#7C3AED" opacity="0.95"><animate attributeName="height" from="0" to="6.1" dur="0.7s" begin="0.4s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1"/><animate attributeName="y" from="158" to="151.9" dur="0.7s" begin="0.4s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1"/><title>12 submissions</title></rect>
+      <rect x="622" y="158" width="12" height="0" rx="3" fill="#2563EB" opacity="0.95"><animate attributeName="height" from="0" to="4" dur="0.7s" begin="0.48s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1"/><animate attributeName="y" from="158" to="154" dur="0.7s" begin="0.48s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1"/><title>1 submissions</title></rect>
+      <rect x="640" y="158" width="12" height="0" rx="3" fill="#7C3AED" opacity="0.95"><animate attributeName="height" from="0" to="4" dur="0.7s" begin="0.56s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1"/><animate attributeName="y" from="158" to="154" dur="0.7s" begin="0.56s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1"/><title>6 submissions</title></rect>
+      <rect x="658" y="158" width="12" height="0" rx="3" fill="#2563EB" opacity="0.95"><animate attributeName="height" from="0" to="21.3" dur="0.7s" begin="0.64s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1"/><animate attributeName="y" from="158" to="136.7" dur="0.7s" begin="0.64s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1"/><title>42 submissions</title></rect>
+      <rect x="676" y="158" width="12" height="0" rx="3" fill="#7C3AED" opacity="0.95"><animate attributeName="height" from="0" to="4.1" dur="0.7s" begin="0.72s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1"/><animate attributeName="y" from="158" to="153.9" dur="0.7s" begin="0.72s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1"/><title>8 submissions</title></rect>
+      <rect x="694" y="158" width="12" height="0" rx="3" fill="#2563EB" opacity="0.95"><animate attributeName="height" from="0" to="4" dur="0.7s" begin="0.8s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1"/><animate attributeName="y" from="158" to="154" dur="0.7s" begin="0.8s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1"/><title>1 submissions</title></rect>
+      <rect x="712" y="158" width="12" height="0" rx="3" fill="#7C3AED" opacity="0.95"><animate attributeName="height" from="0" to="13.7" dur="0.7s" begin="0.88s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1"/><animate attributeName="y" from="158" to="144.3" dur="0.7s" begin="0.88s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1"/><title>27 submissions</title></rect>
+    <text x="620" y="177" text-anchor="middle" font-family="'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="8.8" fill="#64748B">submissions per active day</text>
+
+    <!-- Footer Note -->
+    <text x="466" y="210" text-anchor="middle" font-family="'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9.2" fill="#64748B">auto-updated daily from codechef.com/users/sreerishi_110</text>
+  </g>
+
+  <rect x="0.5" y="0.5" width="759" height="225" rx="15" fill="none" stroke="#CBD5E1" stroke-width="1.2"/>
+</svg>

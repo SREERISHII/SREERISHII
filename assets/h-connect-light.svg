@@ -1,0 +1,19 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 44" width="1000" height="44" role="img" aria-label="Let&apos;s Connect">
+  <defs>
+    <linearGradient id="l-connect-l" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#CBD5E1" stop-opacity="0.5"/>
+      <stop offset="70%" stop-color="#7C3AED" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#7C3AED"/>
+    </linearGradient>
+    <linearGradient id="r-connect-l" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2563EB"/>
+      <stop offset="30%" stop-color="#2563EB" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#CBD5E1" stop-opacity="0.5"/>
+    </linearGradient>
+  </defs>
+  <line x1="0" y1="22" x2="364" y2="22" stroke="url(#l-connect-l)" stroke-width="2" stroke-linecap="round"/>
+  <!-- hdr-pulse --><circle cx="372" cy="22" r="4.5" fill="none" stroke="#7C3AED" stroke-width="1.2"><animate attributeName="r" values="4.5;9.5;4.5" dur="3.4s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.65;0;0.65" dur="3.4s" repeatCount="indefinite"/></circle><circle cx="372" cy="22" r="4.5" fill="#7C3AED"/>
+  <text x="500" y="28" text-anchor="middle" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Inter',Helvetica,Arial,sans-serif" font-size="22" font-weight="600" letter-spacing="-0.2" fill="#1F2328">Let&apos;s Connect</text>
+  <circle cx="628" cy="22" r="4.5" fill="none" stroke="#2563EB" stroke-width="1.2"><animate attributeName="r" values="4.5;9.5;4.5" dur="3.4s" begin="1.7s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.65;0;0.65" dur="3.4s" begin="1.7s" repeatCount="indefinite"/></circle><circle cx="628" cy="22" r="4.5" fill="#2563EB"/>
+  <line x1="636" y1="22" x2="1000" y2="22" stroke="url(#r-connect-l)" stroke-width="2" stroke-linecap="round"/>
+</svg>
