@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 226" width="760" height="226" role="img" aria-labelledby="cc-title-light cc-desc-light">
   <title id="cc-title-light">CodeChef Live Tracker — sreerishi_110</title>
-  <desc id="cc-desc-light">643 problems solved, current rating 851  ·  1★, highest rating 851, current streak 1 day, highest streak 15 days, 50 active days.</desc>
+  <desc id="cc-desc-light">643 problems solved, current rating 851  ·  1★, highest rating 851, current streak 0 days, highest streak 15 days, 50 active days.</desc>
   <defs>
     <linearGradient id="cc-bg-light" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#FFFFFF"/>
@@ -72,7 +72,7 @@
       <text x="148" y="31" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Inter',Helvetica,Arial,sans-serif" font-size="20" font-weight="700" fill="#0F172A">851</text>
 
       <text x="0" y="56" font-family="'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9.2" font-weight="600" letter-spacing="0.8" fill="#475569">CURRENT STREAK</text>
-      <text x="0" y="77" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Inter',Helvetica,Arial,sans-serif" font-size="18.5" font-weight="700" fill="#2563EB">1 day</text>
+      <text x="0" y="77" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Inter',Helvetica,Arial,sans-serif" font-size="18.5" font-weight="700" fill="#2563EB">0 days</text>
 
       <text x="148" y="56" font-family="'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9.2" font-weight="600" letter-spacing="0.8" fill="#475569">HIGHEST STREAK</text>
       <text x="148" y="77" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Inter',Helvetica,Arial,sans-serif" font-size="18.5" font-weight="700" fill="#7C3AED">15 days</text>
